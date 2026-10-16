@@ -74,7 +74,7 @@
 </head>
 <body>
     <h1>Privacy Policy</h1>
-    <p class="effective-date">Effective Date: February 21, 2026</p>
+    <p class="effective-date">Effective Date: October 16, 2026</p>
     
     <div class="highlight">
         <p><strong>Important Notice:</strong> NUST One is an <strong>unofficial, student-developed app</strong> and is not affiliated with, endorsed by, or officially connected to the National University of Sciences and Technology (NUST), NUST LMS (Moodle), or QALAM in any way.</p>
@@ -90,18 +90,20 @@
         <li><strong>Full Name:</strong> To personalize your experience and display on your profile</li>
     </ul>
     
-    <p><strong>Information You Provide:</strong></p>
+    <p><strong>Information You Provide & Permissions:</strong></p>
     <ul>
         <li><strong>Timetable Data:</strong> Your class schedules, activities, and reminder preferences stored locally on your device</li>
         <li><strong>LMS Credentials:</strong> Your NUST LMS (Moodle) login token stored securely in encrypted form on your device</li>
         <li><strong>QALAM Credentials:</strong> Your QALAM portal credentials stored in encrypted form locally on your device</li>
+        <li><strong>Calendar Access (Optional):</strong> With your explicit runtime permission, the app accesses your device's calendar solely to sync LMS deadlines and assignment due dates into your selected Google/device calendar. The app does not read, collect, or store your personal calendar events.</li>
         <li><strong>User-Generated Content:</strong> Events you create, feedback you post, and comments you make</li>
     </ul>
 
     <p><strong>Automatically Collected:</strong></p>
     <ul>
-        <li><strong>Device Information:</strong> Device ID for ad serving (via Google AdMob)</li>
-        <li><strong>Usage Data:</strong> App interactions, feature usage, and crash reports (via Firebase)</li>
+        <li><strong>Device Information:</strong> Device ID and advertising identifiers for ad serving (via Google AdMob)</li>
+        <li><strong>Usage & Analytics Data:</strong> App interactions, feature engagement (such as screens viewed, buttons clicked, and tools accessed), session durations, and crash reports (via Google Firebase) to understand feature popularity and improve performance</li>
+        <li><strong>Aggregated Academic Demographics:</strong> Generalized academic standing (e.g., degree program and semester label) without personal student identities, names, registration numbers, or individual course grades, used to understand which academic cohorts the app serves best</li>
         <li><strong>Cookies:</strong> Session cookies for LMS integration to keep you logged in</li>
     </ul>
 
@@ -110,10 +112,11 @@
     <ul>
         <li><strong>Authentication:</strong> Verify you're a NUST student and maintain your session</li>
         <li><strong>Core Features:</strong> Display your courses, timetable, events, and academic information</li>
+        <li><strong>Calendar Synchronization:</strong> Insert upcoming academic deadlines into your device calendar upon request</li>
         <li><strong>Notifications:</strong> Send class reminders based on your timetable settings</li>
         <li><strong>Communication:</strong> Show announcements and respond to your feedback</li>
-        <li><strong>Monetization:</strong> Display relevant ads via Google AdMob to support app development</li>
-        <li><strong>Improvement:</strong> Analyze app usage to fix bugs and add features you need</li>
+        <li><strong>Monetization:</strong> Display relevant banner, interstitial, and rewarded ads via Google AdMob to support ongoing development</li>
+        <li><strong>Improvement & Analytics:</strong> Analyze aggregated app interactions via Firebase Analytics to measure feature usage (such as GPA predictor, Score Roadmap, and Calendar Sync adoption), fix technical bugs, and guide future updates</li>
     </ul>
 
     <h2>3. Data Storage & Security</h2>
@@ -123,7 +126,7 @@
         <li>QALAM credentials - <strong>encrypted</strong> in SharedPreferences</li>
         <li>LMS authentication tokens - encrypted storage</li>
         <li>Timetable and reminders - SQLite database on your device</li>
-        <li>Cached course data - for offline viewing</li>
+        <li>Cached course data - for offline viewing and instant loading</li>
     </ul>
 
     <p><strong>Cloud Storage (Firebase):</strong></p>
@@ -143,13 +146,15 @@
     <ul>
         <li>Firebase Authentication - Manages your Google Sign-In</li>
         <li>Firebase Firestore - Stores events, feedback, and user data</li>
-        <li>Firebase Remote Config - Controls app features and updates</li>
+        <li>Firebase Remote Config - Controls app features and dynamic configurations</li>
+        <li>Firebase Analytics - Collects anonymized, aggregated app engagement metrics (screen views, feature interactions, and performance telemetry) to understand how students use the app. No personally identifiable student credentials, registration numbers, or academic transcripts are shared or logged.</li>
         <li><a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Policy</a></li>
     </ul>
 
     <p><strong>Google AdMob:</strong></p>
     <ul>
         <li>Displays ads to support free app development</li>
+        <li>Offers optional rewarded video ads to unlock specific convenience tools (such as the Score Roadmap or bulk Calendar Sync)</li>
         <li>Collects device ID and ad interaction data</li>
         <li>May use personalized ads based on your interests</li>
         <li><a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></li>
@@ -167,16 +172,16 @@
 
     <h2>5. Data Retention & Deletion</h2>
 
-<ul>
-    <li><strong>Events:</strong> Automatically deleted 24 hours after the event date</li>
-    <li><strong>Announcements:</strong> Auto-deleted based on duration</li>
-    <li><strong>Feedback Posts:</strong> When you delete your account, your feedback content is preserved but anonymized (shown as "Deleted User") to help the community</li>
-    <li><strong>Your Account:</strong> Use the "Delete Account" option in your profile to remove your account and personal data instantly</li>
-    <li><strong>Local Data:</strong> Timetable, LMS tokens, and QALAM credentials are automatically deleted when you uninstall the app</li>
-</ul>
+    <ul>
+        <li><strong>Events:</strong> Automatically deleted 24 hours after the event date</li>
+        <li><strong>Announcements:</strong> Auto-deleted based on duration</li>
+        <li><strong>Feedback Posts:</strong> When you delete your account, your feedback content is preserved but anonymized (shown as "Deleted User") to help the community</li>
+        <li><strong>Your Account:</strong> Use the "Delete Account" option in your profile to remove your account and personal data instantly</li>
+        <li><strong>Local Data:</strong> Timetable, LMS tokens, and QALAM credentials are automatically deleted when you uninstall the app</li>
+    </ul>
 
-<p><strong>What Gets Deleted:</strong> Your authentication account, profile information, and personal identifiers.</p>
-<p><strong>What Gets Anonymized:</strong> Your feedback posts remain visible as "Deleted User" to preserve community value.</p>
+    <p><strong>What Gets Deleted:</strong> Your authentication account, profile information, and personal identifiers.</p>
+    <p><strong>What Gets Anonymized:</strong> Your feedback posts remain visible as "Deleted User" to preserve community value.</p>
 
     <h2>6. Your Rights</h2>
     
@@ -185,7 +190,8 @@
         <li><strong>Access:</strong> View what data we have about you</li>
         <li><strong>Correction:</strong> Update your information through your profile</li>
         <li><strong>Deletion:</strong> Delete your account instantly using the "Delete Account" option in Profile → Account Settings</li>
-        <li><strong>Opt-Out:</strong> Disable personalized ads in your device settings</li>
+        <li><strong>Opt-Out of Analytics & Ads:</strong> Disable personalized ads and reset your advertising ID in your Android settings (Settings → Google → Ads)</li>
+        <li><strong>Revoke Permissions:</strong> Revoke Calendar or Notification permissions at any time via Android App Settings</li>
         <li><strong>Data Export:</strong> Request a copy of your data (email us)</li>
     </ul>
 
